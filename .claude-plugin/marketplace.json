@@ -1,6 +1,6 @@
 {
-  "name": "session-rollover-dev",
-  "owner": { "name": "session-rollover" },
+  "name": "ark-claude-plugins",
+  "owner": { "name": "ARK Smart Solutions" },
   "plugins": [
     {
       "name": "session-rollover",

@@ -1,6 +1,6 @@
 {
   "name": "session-rollover",
   "version": "0.1.0",
-  "license": "PolyForm-Strict-1.0.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "description": "Hand off the current Claude Code session and continue in a fresh VS Code tab."
 }

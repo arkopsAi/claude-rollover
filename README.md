@@ -15,10 +15,10 @@ Add this repository as a marketplace, then install the plugin:
 
 ```text
 /plugin marketplace add arkopsAi/claude-rollover
-/plugin install session-rollover@session-rollover-dev
+/plugin install session-rollover@ark-claude-plugins
 ```
 
-`session-rollover-dev` is the `name` field in [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json). To try it from a local clone, use a path that starts with `./` or `../`:
+`ark-claude-plugins` is the `name` field in [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json). To try it from a local clone, use a path that starts with `./` or `../`:
 
 ```text
 /plugin marketplace add ./claude-rollover
@@ -85,4 +85,4 @@ plugins/session-rollover/
 
 ## License
 
-PolyForm Strict 1.0.0. Free for noncommercial use only (see the LICENSE for what counts; use in a for-profit business is not licensed); you may not distribute the software, change it, or build new works from it. See [LICENSE](LICENSE).
+PolyForm Noncommercial 1.0.0. Free for noncommercial use; commercial use needs a separate license from ARK SMART SOLUTIONS SRL. See [LICENSE](LICENSE).
