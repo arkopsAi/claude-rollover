@@ -1,0 +1,11 @@
+{
+  "name": "session-rollover-dev",
+  "owner": { "name": "session-rollover" },
+  "plugins": [
+    {
+      "name": "session-rollover",
+      "source": "./plugins/session-rollover",
+      "description": "Hand off a Claude Code session to a fresh one."
+    }
+  ]
+}
