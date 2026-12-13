@@ -85,4 +85,4 @@ plugins/session-rollover/
 
 ## License
 
-PolyForm Noncommercial 1.0.0. Free for noncommercial use; commercial use needs a separate license from ARK SMART SOLUTIONS SRL. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
